@@ -34,4 +34,11 @@ for src, rel in COPY:
     os.makedirs(os.path.dirname(dst), exist_ok=True)
     shutil.copy2(src, dst)
     print("コピー:", rel)
+# 配布用フォルダ一式 (BepInEx, ビルド済みプラグイン, フォント) を dist/ に複製。
+# タグを push すると GitHub Actions がこれを zip にして Release に添付する。
+DIST_OUT = os.path.join(OUT, "dist")
+if os.path.isdir(DIST_OUT):
+    shutil.rmtree(DIST_OUT)
+shutil.copytree(os.path.join(ROOT, "配布用"), DIST_OUT)
+print("コピー: dist/ (配布用フォルダ一式)")
 print("完了:", OUT)

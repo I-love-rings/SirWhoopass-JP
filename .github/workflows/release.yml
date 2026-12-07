@@ -1,0 +1,38 @@
+name: Release
+
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: 'Release tag (e.g. v1.0.1)'
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-24.04
+    env:
+      TAG: ${{ github.event.inputs.tag || github.ref_name }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Package
+        run: |
+          cd dist
+          zip -r "../SirWhoopass_JP_Patch_${TAG}.zip" .
+
+      - name: Create or update release
+        run: |
+          if gh release view "$TAG" > /dev/null 2>&1; then
+            gh release upload "$TAG" SirWhoopass_JP_Patch_*.zip --clobber
+          else
+            sed "s/{VERSION}/${TAG}/g" package/release_notes.md > notes.md
+            gh release create "$TAG" SirWhoopass_JP_Patch_*.zip \
+              --title "Sir Whoopass: Immortal Death 日本語化パッチ ${TAG}" \
+              --notes-file notes.md
+          fi
