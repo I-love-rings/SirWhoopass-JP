@@ -45,7 +45,12 @@
 | `tools/manual_ja.json` | キー単位の手動訳（常に優先） |
 | `tools/normalize_ja.tsv` | 訳文の後処理ルール（正規表現） |
 | `translation/translation_ja.json` | 完成した翻訳データ |
-| `package/` | 配布 zip に同梱する説明書とフォントライセンス |
+| `package/` | 配布 zip に同梱する説明書、フォントのライセンス、Release の説明文 |
+| `dist/` | 配布 zip の中身（BepInEx、ビルド済みプラグイン、フォント） |
+
+## リリース
+
+`v*` のタグを push すると GitHub Actions（`.github/workflows/release.yml`）が `dist/` を zip にして Release を作成・添付します。プラグインのビルドにはゲーム本体の DLL が必要なため、ビルドは手元で行い、`tools/sync_github.py` で `dist/` を更新してからコミットします。
 
 ## 注意
 
