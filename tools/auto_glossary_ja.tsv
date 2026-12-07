@@ -1,0 +1,9 @@
+# 自動用語集（固有名詞フェーズで生成）。直接編集してOK。
+# 手動で確定させたい語は glossary_ja.tsv に書くと、こちらより優先されます。
+BFS9000	BFS9000
+Deal-with-it glasses 2	ドヤ顔サングラス 2
+Deal-with-it glasses 3	ドヤ顔サングラス 3
+Deal-with-it glasses 4	ドヤ顔サングラス 4
+Deal-with-it glasses 5	ドヤ顔サングラス 5
+Deal-with-it glasses 6	ドヤ顔サングラス 6
+S-WAP0	S-WAP0

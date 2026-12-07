@@ -1,0 +1,335 @@
+# 手動用語集（英語<TAB>日本語）。最優先で使われます。大文字小文字を区別し、単語単位で一致したものを置換します。
+# ここに書いた訳語は翻訳時に強制的に使われるため、表記揺れが起きません。自由に追加・修正してください。行頭 # はコメント。
+# ※ キャラ名・地名・アイテム名などは固有名詞フェーズで auto_glossary_ja.tsv に自動登録されます。
+Sir Whoopass	サー・ウーパス
+Whoopass	ウーパス
+The Immortal	イモータル
+Immortal Death	イモータル・デス
+Melisande	メリザンド
+Cling	クリング
+Goddess Cling	女神クリング
+The Joyful One	喜びの者
+The Goddess	女神
+Lucy	ルーシー
+Sullivan	サリバン
+Richard Morning-Woode	リチャード・モーニングウッド
+Richard Evening-Woode	リチャード・イブニングウッド
+Jens	イェンス
+Blackschmidt	ブラックシュミット
+Kenny No-Balls	ケニー・ノーボールズ
+Grööt	グルート
+Big Daddy Grööt	ビッグダディ・グルート
+Billy-Bob	ビリー・ボブ
+Sven-Olof	スヴェン＝オロフ
+Carl-Gustaf	カール＝グスタフ
+Pennydumb	ペニーダム
+Fungoid Bob	キノコのボブ
+Boner	ボーナー
+Little Red Riding Hood	赤ずきん
+Riding Hood	赤ずきん
+Big Bad Wolf	大きな悪いオオカミ
+Ms. Wyvern	ワイバーン女史
+Bouncer	用心棒
+The Narrator	ナレーター
+Our hero	我らが英雄
+Stonedale	ストーンデール
+Weirdwood	ウィアードウッド
+Jolly Barrel Inn	陽気な樽亭
+Not-So-Secret Portal-To-The-Sky	あまり秘密じゃない天空へのポータル
+Portal-To-The-Sky	天空へのポータル
+Guardian Shield	ガーディアン・シールド
+Guardian Tower	ガーディアン・タワー
+Force Field	フォースフィールド
+Legendary Villain-Beating Artifact	伝説の悪党ぶちのめしアーティファクト
+Ticket-o-Tron 3000	チケット・オ・トロン3000
+HoverCraft	ホバークラフト
+Garden Gnome	庭のノーム
+Orc	オーク
+Grog	グロッグ
+Rage	レイジ
+Mana	マナ
+Health	体力
+Strength	筋力
+Agility	敏捷
+Luck	幸運
+Protection	防御
+Ancient Ruins	古代遺跡
+Trial of Courage	勇気の試練
+Trial of Strength	力の試練
+Trial of Wisdom	知恵の試練
+# --- 固有名詞（地名・敵・アイテム・帽子・ステータス効果など、手動確定） ---
+Demon Bat Cave	悪魔コウモリの洞窟
+Damp Skeleton Cave	じめじめ骸骨洞窟
+Ancient Ruins of Moist Overhangs	じめじめ岩棚の古代遺跡
+Ancient Ruins of Empty Echoes	むなしいこだまの古代遺跡
+Ancient Ruins of Misplaced Belongings	忘れ物の古代遺跡
+Ancient Ruins of Vitamin D Addition	ビタミンD補給の古代遺跡
+Ancient Ruins of Dirty Feet	汚い足の古代遺跡
+Cave of Imperfectly Designed Walls	設計ミスの壁の洞窟
+Ancient Ruins of Moldy Ceiling	カビた天井の古代遺跡
+Cave of Poor Intrusion Prevention	防犯ガバガバの洞窟
+Cave of Peekaboo	いないいないばあの洞窟
+Cave of Inadequate Opportunities	チャンス不足の洞窟
+Cave of Stuffed Pantrys	パンパン食料庫の洞窟
+Ancient Ruins of Stubbed Toes	足の小指ぶつけの古代遺跡
+Ancient Ruins of Leaky Roof	雨漏り屋根の古代遺跡
+Ancient Ruins of Chilly Winds	すきま風の古代遺跡
+Tutorial Level	チュートリアルステージ
+Trial of Courage Reward Area	勇気の試練・報酬エリア
+Trial of Wisdom Reward Area	知恵の試練・報酬エリア
+Trial of Strength Reward Area	力の試練・報酬エリア
+Jolly Barrel Inn Cellar	陽気な樽亭の地下室
+Stonedale Sewers	ストーンデール下水道
+Gilded Flying Challenge	黄金の飛行チャレンジ
+Bard of "The Goblin Band"	「ゴブリン・バンド」の吟遊詩人
+Jens, The Blackschmidt	ブラックシュミットのイェンス
+Goddess Cling, The Joyful One	喜びの者、女神クリング
+Melisande, The Busy Bartender	多忙なバーテンダー、メリザンド
+Ghost of Melisande	メリザンドの幽霊
+Richard Morning-Woode, The Ticket Master	チケットマスター、リチャード・モーニングウッド
+Richard Evening-Woode, The HoverCraft Vendor	ホバークラフト売り、リチャード・イブニングウッド
+Cupcake	カップケーキ
+Big Boi	ビッグボーイ
+Spawn	幼体
+Rabid Sewer Rat	狂暴な下水ネズミ
+Orc Warmaiden	オークの戦乙女
+Elder Summoner	長老召喚士
+Elder Grandmother	長老おばあちゃん
+The IRS Guy	税務署の人
+Cute Cat	かわいい猫
+Cute cat	かわいい猫
+Demon Bat	悪魔コウモリ
+Angry Goat	怒れるヤギ
+Orc Hipster	オークのヒップスター
+Orc Noob	オークの初心者
+Orc Sneaker	忍び足オーク
+Flamboyant Orc	派手なオーク
+Orc Commander	オークの指揮官
+Orc Shaman	オークのシャーマン
+Orc Witch Doctor	オークの呪術医
+Shotgun Knight	ショットガン騎士
+Shroom	キノコ
+Sneaky Boner	こっそりボーナー
+Magical Boner	魔法のボーナー
+Big Bad Boner	大きな悪いボーナー
+Spider Momma	クモママ
+Spiderling	子グモ
+Summoner	召喚士
+Wicked Witch	悪い魔女
+Wolf	オオカミ
+Grumpy Worm	不機嫌なミミズ
+The brother of the one you killed in that cave earlier	さっき洞窟で倒したヤツの兄弟
+Boss Key	ボスの鍵
+Your-First-Weapon™	はじめての武器™
+Ticket for the "Wild and Extraordinary Guardian Tower Tour"	「ワイルドで驚異のガーディアン・タワー・ツアー」のチケット
+Ticket-o-Tron 3000™	チケット・オ・トロン3000™
+Wheel Of Cheese	ホールチーズ
+Easter Egg	イースターエッグ
+Egg	卵
+Fire Ammo	火炎弾
+Emerald Shard	エメラルドの欠片
+Amethyst Shard	アメジストの欠片
+Amber Shard	琥珀の欠片
+Health Shard	体力の欠片
+Chickenator	チキネーター
+Bonk™	ボンク™
+Excalibur	エクスカリバー
+Big-Ass Sword™	バカデカ剣™
+Small Ass Sword	チビ剣
+Crispynator™	クリスピネーター™
+Fool Splitter™	アホ割り™
+The Legendary Villain-Beating Artifact™	伝説の悪党ぶちのめしアーティファクト™
+Legendary Villain-Beating Artifact Piece	伝説の悪党ぶちのめしアーティファクトの欠片
+Legendary Villain-Beating Artifact Piece: Umbrella Hat	伝説の悪党ぶちのめしアーティファクトの欠片：傘帽子
+Legendary Villain-Beating Artifact Piece: Shield	伝説の悪党ぶちのめしアーティファクトの欠片：盾
+Legendary Villain-Beating Artifact Piece: Cape	伝説の悪党ぶちのめしアーティファクトの欠片：マント
+Incinerator	インシネレーター
+Flamethrower 6000 - Bane of the Marshmallows™	火炎放射器6000 - マシュマロの天敵™
+Lava Launcher	溶岩ランチャー
+Flaming Fury	フレイミング・フューリー
+Twinkle	トゥインクル
+Holy Shit	ホーリーシット
+Regret	リグレット
+Earth Shaker	アースシェイカー
+Shatter Skull	シャッタースカル
+Spineripper, Destroyer of Dreams	夢の破壊者スパインリッパー
+Fire Immunity Potion	火炎無効ポーション
+Gold	ゴールド
+Cowboy Hat	カウボーイハット
+Captain's Hat	キャプテンハット
+Bunny Headband	ウサ耳カチューシャ
+Bucket Hat	バケットハット
+Bowler Hat	山高帽
+Brown Bowler Hat	茶色の山高帽
+Gray Bowler Hat	灰色の山高帽
+Balloon Hat	バルーンハット
+Liberty Hat	自由の帽子
+Wig	カツラ
+Floppy Sun Hat	つば広サンハット
+Skimmer Hat	スキマーハット
+Royal Crown	王冠
+Rabbit Cap	ウサギ帽
+Propeller Hat	プロペラ帽
+Leather Helmet	革のヘルメット
+Brown Beanie	茶色のビーニー
+Green Beanie	緑のビーニー
+Western Hat	ウエスタンハット
+Ordinary Cap	ふつうのキャップ
+Bandana	バンダナ
+Cloche Hat	クロッシュ帽
+Drifter's Hat	流れ者の帽子
+Straw Cowboy Hat	麦わらカウボーイハット
+Beret	ベレー帽
+Construction Helmet	工事用ヘルメット
+Foreign Hat	異国の帽子
+Boater Hat	ボーターハット
+Brown Homburg Hat	茶色のホンブルグ帽
+Homburg Hat	ホンブルグ帽
+Black Cap	黒のキャップ
+Green Cap	緑のキャップ
+Cloth Cap	布のキャップ
+Winter Hat	冬用帽子
+Ushanka	ウシャンカ
+Tophat	シルクハット
+Sombrero	ソンブレロ
+Sheriff Hat	保安官の帽子
+Police Cap	警察帽
+Pirate Hat	海賊帽
+Denim Cap	デニムキャップ
+Green Fedora	緑のフェドーラ帽
+Brown Fedora	茶色のフェドーラ帽
+Black Fedora	黒のフェドーラ帽
+Purple Witch Hat	紫の魔女帽子
+Witch Hat	魔女帽子
+Jack-o’-lantern	ジャック・オ・ランタン
+Deal-with-it glasses	ドヤ顔サングラス
+Dodge	回避
+Level	レベル
+Experience	経験値
+Fire Resistance	炎耐性
+Wyvern Skin	ワイバーンの皮膚
+Wolf Skin	オオカミの皮膚
+Toad Skin	ヒキガエルの皮膚
+Expert Staff Spinner	達人の杖回し
+Master Staff Spinner	名人の杖回し
+Artisian Staff Spinner	腕利きの杖回し
+Expert Mace Turner	達人のメイス使い
+Master Mace Turner	名人のメイス使い
+Artisian Mace Turner	腕利きのメイス使い
+Expert Sword Swinger	達人の剣振り
+Master Sword Swinger	名人の剣振り
+Artisian Sword Swinger	腕利きの剣振り
+Expert Gunslinger	達人ガンスリンガー
+Master Gunslinger	名人ガンスリンガー
+Gunslinger	ガンスリンガー
+Mild Harm	ちょっとした危害
+Rabbit Feet	ウサギの足
+High Octane Gaming	ハイオク・ゲーミング
+Bottom Blaster	おしりブラスター
+Extreme Artery expansion	超・動脈拡張
+Artery expansion	動脈拡張
+Trick or treat!	トリック・オア・トリート！
+Meow!	ニャー！
+Love Fool	恋の愚か者
+Haddiraija!	ハディライヤ！
+Confetti Maker 3000™	紙吹雪メーカー3000™
+Pirate Lord	海賊王
+Ammunition Liberation	弾薬解放
+Robin Good	ロビン・グッド
+Acid Rain	酸性雨
+Crispy	こんがり
+Piece of Candy	キャンディ1個
+Can of Whoopass™	ウーパス缶™
+Can of Whoopass	ウーパス缶
+Feather Falling	フェザーフォール
+Squeaking Inhibition	キーキー抑制
+Fire protection	炎防御
+Fire Protection	炎防御
+Flappy Knight Game Cartridge	フラッピーナイトのゲームカートリッジ
+Flappy Knight	フラッピーナイト
+Sugar-free candy	シュガーフリーキャンディ
+Octopus Slime outfit	タコスライムの衣装
+Unicorn outfit	ユニコーンの衣装
+Halloween blue outfit	ハロウィンの青い衣装
+Halloween Gimp outfit	ハロウィンのボンデージ衣装
+Gimp outfit	ボンデージ衣装
+Halloween outfit	ハロウィンの衣装
+Orc Noob outfit	オークの初心者の衣装
+Default look	デフォルトの見た目
+Bottle of Milk	牛乳瓶
+Bacon	ベーコン
+Cup of Catuccino	ニャプチーノ1杯
+Catuccino	ニャプチーノ
+Mistlefoe	ヤドリ敵
+Explosive Bomb	爆発する爆弾
+Grilled Chicken	グリルチキン
+Big Can of Grease	大きなグリース缶
+Delicious Grog	おいしいグロッグ
+Super Charged Jet Pack 2000™	スーパーチャージ・ジェットパック2000™
+Jet Pack	ジェットパック
+Jetpack	ジェットパック
+Delicious Candy	おいしいキャンディ
+Carnival Site	カーニバル会場
+Orc Camp	オークのキャンプ
+Pimp My Protagonist	主人公改造計画
+Lakeside Farm	湖畔の農場
+Mysterious Door	謎の扉
+Almost Stable Rocks	ほぼ安定した岩
+Mysterious Vendor	謎の商人
+Ruins	遺跡
+Gilded Ruins	黄金の遺跡
+Cat	猫
+Energy Orb	エネルギーオーブ
+Sinister Orc Portal	邪悪なオークのポータル
+Slightly Less Sinister Orc Portal	ちょっとだけマシなオークのポータル
+Dark and spooky forest	暗くて不気味な森
+Potions R Us!	ポーションざラス！
+Wyvern's Lair	ワイバーンの巣
+Wyvern	ワイバーン
+Sharp-Shooter Chicken	狙撃ニワトリ
+Hangman	ハングマン
+Donutello	ドーナテロ
+Gingerbrad	ジンジャーブラッド
+Glimmer Punk	グリマーパンク
+Irascibrett	イラシブレット
+The Yolker	ザ・ヨーカー
+Scumbob	スカムボブ
+Shkek	シュケック
+Neon Neil	ネオン・ニール
+Tronish	トロニッシュ
+Pool Party	プールパーティー
+Green Knight of Culture™	文化の緑騎士™
+Jarl 'Ulf' Whoopass	ヤール・“ウルフ”・ウーパス
+Ultimate Spicy	アルティメット・スパイシー
+Arcane Dust	秘術の粉
+Death Ray	デスレイ
+# --- 本文で揺れた語（2026-12-07 追加） ---
+The Jolly Barrel Inn	陽気な樽亭
+The Guardian Shield	ガーディアン・シールド
+The Immortal's	イモータル
+Not-So-Secret-Portal-To-The-Sky	あまり秘密じゃない天空へのポータル
+The Ceaseless Warriors Guild	不屈の戦士ギルド
+Ceaseless Warriors Guild	不屈の戦士ギルド
+Whoop Ass	必殺ぶちのめし
+Entlings	エントリング
+Entling	エントリング
+Garden Gnomes	庭のノーム
+Gnomes	ノーム
+Gnome	ノーム
+Orcheologists	オーク考古学者
+Orcheologist	オーク考古学者
+Town Hall	町役場
+Bard	吟遊詩人
+Missy	ミッシー
+Kenny	ケニー
+Shannon	シャノン
+The Daily Game Developer	日刊ゲーム開発者
+Dungeon Chronicles	ダンジョン・クロニクル
+The Stonedale Times	ストーンデール・タイムズ
+The Orc Bugle	オーク・ビューグル
+Entlings Today	エントリング・トゥデイ
+The Weirdwood Gazette	ウィアードウッド・ガゼット
+The Skeleton Post	スケルトン・ポスト
+The Immortal's Revenue Service	イモータル国税庁（IRS）
+The IRS Guy	税務署の人
+IRS Guy	税務署の人
