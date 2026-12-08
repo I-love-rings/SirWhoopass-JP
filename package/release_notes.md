@@ -1,4 +1,4 @@
-Sir Whoopass: Immortal Death（Windows版）の非公式日本語化パッチです。
+PC 版「Sir Whoopass: Immortal Death」（GOG 版）の非公式日本語化パッチです。
 
 ## 使い方
 1. 下の **Assets** から `SirWhoopass_JP_Patch_{VERSION}.zip` をダウンロードして展開

@@ -1,6 +1,6 @@
 # Sir Whoopass: Immortal Death 日本語化パッチ
 
-[Sir Whoopass™: Immortal Death](https://www.gog.com/game/sir_whoopass_immortal_death)（Windows版）のメニュー・会話・アイテム名・クエストなどを日本語で表示できるようにする非公式パッチです。
+PC 版「[Sir Whoopass™: Immortal Death](https://www.gog.com/game/sir_whoopass_immortal_death)」（GOG 版）のメニュー・会話・アイテム名・クエストなどを日本語で表示できるようにする非公式パッチです。
 
 ゲーム内の **設定 → ゲームプレイ → Language** に「日本語」が追加され、英語と切り替えられます。日本語フォントは BIZ UDPゴシック を使用しています。
 
@@ -55,7 +55,7 @@
 ## 注意
 
 - 非公式パッチです。自己責任でご利用ください。
-- GOG 版で確認しています。Steam 版も同じ Unity 構成であれば動作する見込みです。
+- GOG 版を対象に作成・動作確認しています。
 - ゲームのアップデートで文字列が追加・変更された場合、その部分は英語で表示されます。
 
 ## ライセンス

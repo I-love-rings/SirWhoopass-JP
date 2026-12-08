@@ -2,7 +2,7 @@
 ==========================================================
 
 ■ 対応
-  Windows版（GOG版で確認したファイル構成に基づき作成。Steam版も同じUnity構成なら動作する見込み）
+  PC 版「Sir Whoopass: Immortal Death」（GOG 版）
 
 ■ インストール
   1. このフォルダの中身（BepInEx フォルダ、winhttp.dll、doorstop_config.ini など）を
